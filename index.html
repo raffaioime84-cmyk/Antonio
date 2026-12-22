@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Per Antonio | Bianconero</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: #ffffff;
+      background-color: #0a0a0a;
+      background-image: repeating-linear-gradient(
+        90deg,
+        #0a0a0a 0px,
+        #0a0a0a 60px,
+        #161616 60px,
+        #161616 120px
+      );
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 820px;
+      background: rgba(12, 12, 12, 0.94);
+      border: 2px solid #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.85);
+    }
+
+    .header {
+      background: #ffffff;
+      color: #000000;
+      padding: 18px 24px;
+      text-align: center;
+      border-bottom: 4px solid #000000;
+    }
+
+    .header h1 {
+      font-size: 1.8rem;
+      font-weight: 900;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .header p {
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #333333;
+      margin-top: 4px;
+    }
+
+    .video-wrap {
+      position: relative;
+      background: #000000;
+      padding: 16px;
+    }
+
+    video {
+      width: 100%;
+      max-height: 70vh;
+      display: block;
+      border-radius: 10px;
+      border: 1px solid #333333;
+      background: #000000;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 14px 20px 18px;
+      font-size: 0.9rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #bbbbbb;
+      border-top: 1px solid #222222;
+    }
+
+    .footer span {
+      color: #ffffff;
+      font-weight: 800;
+    }
+
+    @media (max-width: 480px) {
+      .header h1 {
+        font-size: 1.35rem;
+        letter-spacing: 2px;
+      }
+      .video-wrap {
+        padding: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="card">
+    <header class="header">
+      <h1>Per Antonio</h1>
+      <p>Fino alla Fine ⚪⚫</p>
+    </header>
+
+    <section class="video-wrap">
+      <video controls playsinline preload="metadata">
+        <source src="video1.mp4" type="video/mp4">
+        Il tuo browser non supporta la riproduzione video.
+      </video>
+    </section>
+
+    <footer class="footer">
+      Stile <span>Bianconero</span> &bull; Speciale per te
+    </footer>
+  </main>
+
+</body>
+</html>
